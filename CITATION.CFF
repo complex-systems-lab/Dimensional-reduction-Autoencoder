@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it using the metadata below."
-type: code
+type: software
 title: "Dimensional-reduction-Autoenc"
-abstract: "Jupyter notebooks accompanying the paper 'Automated discovery of dimensional reductions in coupled oscillators'. 
+abstract: "Jupyter notebooks accompanying the paper 'Automated discovery of dimensional reductions in coupled oscillators'." 
 authors:
   - family-names: "Sisodia"
     given-names: "Dishant"
